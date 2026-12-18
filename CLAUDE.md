@@ -23,11 +23,12 @@ The **public** academic website of Yuanchao Ma, built with the Academic Pages Je
 4. **Do not hand-edit generated content** once a generation pipeline exists. Change the private source and regenerate. Until then, flag any manual content edit in the PR description.
 5. **Never claim a deployment succeeded** without checking the live site or the Pages build status.
 
-## Current state (2026-12-16)
+## Current state (2026-12-18)
 
+- GitHub Pages deploys from `master` at `/` (legacy build). Any change to `master` publishes the site.
 - `master`: placeholder `index.html` only.
-- `dev`: unmodified Academic Pages template (June 2024): sample posts, publications, talks and config values still in place.
-- Confirm with the user which branch GitHub Pages deploys from before changing branch layout.
+- `dev`: unmodified Academic Pages template (June 2024): sample posts, publications, talks and config values still in place. Feature branches target `dev`.
+- Ask the user before changing the deploy branch or branch layout.
 
 ## Template map (Academic Pages)
 
