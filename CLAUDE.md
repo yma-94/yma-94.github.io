@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-Guidance for Claude (and other AI assistants) working in this repository.
+Guidance for Claude (and other AI assistants) working in this repository. A rule marked *Happened* comes from a real incident.
 
 ## What this repo is
 
@@ -43,12 +43,20 @@ Remove all template sample content before the first real deploy. Add `CLAUDE.md`
 
 ## Workflow
 
-1. Read this file and the open PRs before changing anything.
-2. Create a branch: `site/<short-description>`.
-3. Make the change; build locally: `bundle install && bundle exec jekyll serve`.
-4. Check: build passes; no broken internal links; no private data (search the diff for phone/address patterns, personal emails, "submitted", "draft", "TODO").
-5. Open a PR listing what changed, which records were added or updated, and anything needing the user's decision.
-6. Wait for the user to review and merge.
+1. Read this file and the open PRs before changing anything. Check the local clone for unpushed commits and uncommitted changes, report them, and never push from a clone you have not checked. *Happened: an old clone held unpushed commits with unaudited CV content.*
+2. **Plan first.** Write a checklist of what done looks like and the steps; ask all open questions at once, each with a recommendation; start only once the user approves.
+3. Create a branch: `site/<short-description>`.
+4. Make the change; build locally: `bundle install && bundle exec jekyll serve`.
+5. Check: build passes; no broken internal links; no private data (search the diff for phone/address patterns, personal emails, "submitted", "draft", "TODO").
+6. Commit with the GitHub noreply address, never a personal email. *Happened: the first commits of this repository expose a personal email address.*
+7. Open a PR listing what changed, which records were added or updated, and anything needing the user's decision.
+8. Wait for the user to review and merge.
+
+## Files and documents
+
+- No machine paths (`C:\Users\...`, home folders) in any file, commit message or PR: this repository is public, and such paths name a person.
+- Write so that a reader with no access to the conversation understands: never refer to a rule or item by a number from a chat.
+- Keep this file short; it is loaded in every session. When adding a rule, remove any rule it makes redundant.
 
 ## Writing style
 
